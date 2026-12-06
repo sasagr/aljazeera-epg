@@ -8,9 +8,13 @@
     <title lang="en">NEWSHOUR</title>
     <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
   </programme>
-  <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="aljazeera.english">
-    <title lang="en">The Scarcer, The Better</title>
-    <desc lang="en">The shortage in the world drinking water supplies have led to suffering for millions and business opportunities for corporations.</desc>
+  <programme start="20261205010000 +0000" stop="20261205013000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20261205013000 +0000" stop="20261205020000 +0000" channel="aljazeera.english">
+    <title lang="en">Fault Lines : A Model Predator</title>
+    <desc lang="en">The Epstein files, the modeling pipeline, and warnings that went unanswered.</desc>
   </programme>
   <programme start="20261205020000 +0000" stop="20261205030000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -273,8 +277,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261206193000 +0000" stop="20261206200000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Abbas Araghchi</title>
+    <desc lang="en">Iran’s Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="aljazeera.english">
     <title lang="en">The Scarcer, The Better</title>
@@ -353,8 +357,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261207083000 +0000" stop="20261207090000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Abbas Araghchi</title>
+    <desc lang="en">Iran’s Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme start="20261207090000 +0000" stop="20261207093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -473,8 +477,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261208043000 +0000" stop="20261208050000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Abbas Araghchi</title>
+    <desc lang="en">Iran’s Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme start="20261208050000 +0000" stop="20261208053000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -574,7 +578,7 @@
   </programme>
   <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : The 1980s in The Arab World P1</title>
-    <desc lang="en">A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc lang="en">A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -674,7 +678,7 @@
   </programme>
   <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : The 1980s in The Arab World P1</title>
-    <desc lang="en">A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc lang="en">A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The World Now</title>
@@ -685,8 +689,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261209143000 +0000" stop="20261209150000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Abbas Araghchi</title>
+    <desc lang="en">Iran’s Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The Wider Story</title>
@@ -750,7 +754,7 @@
   </programme>
   <programme start="20261210010000 +0000" stop="20261210020000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : The 1980s in The Arab World P1</title>
-    <desc lang="en">A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc lang="en">A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme start="20261210020000 +0000" stop="20261210030000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -865,8 +869,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261210193000 +0000" stop="20261210200000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Abbas Araghchi</title>
+    <desc lang="en">Iran’s Foreign Minister says Iran will not be prevented from defending itself.</desc>
   </programme>
   <programme start="20261210200000 +0000" stop="20261210210000 +0000" channel="aljazeera.english">
     <title lang="en">Malcolm X: Justice By Any Means</title>
@@ -881,8 +885,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261210223000 +0000" stop="20261210230000 +0000" channel="aljazeera.english">
-    <title lang="en">101 East</title>
-    <desc lang="en">101 East reports on the people and events shaping the Asia Pacific region.</desc>
+    <title lang="en">101 East : No Laughing Matter</title>
+    <desc lang="en">101 East explores India's thriving comedy scene where sometimes, humour is no laughing matter.</desc>
   </programme>
   <programme start="20261210230000 +0000" stop="20261210233000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -953,8 +957,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261211093000 +0000" stop="20261211100000 +0000" channel="aljazeera.english">
-    <title lang="en">101 East</title>
-    <desc lang="en">101 East reports on the people and events shaping the Asia Pacific region.</desc>
+    <title lang="en">101 East : No Laughing Matter</title>
+    <desc lang="en">101 East explores India's thriving comedy scene where sometimes, humour is no laughing matter.</desc>
   </programme>
   <programme start="20261211100000 +0000" stop="20261211110000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -1018,7 +1022,7 @@
   </programme>
   <programme start="20261211200000 +0000" stop="20261211210000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : The 1980s in The Arab World P1</title>
-    <desc lang="en">A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc lang="en">A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme start="20261211210000 +0000" stop="20261211220000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -1057,8 +1061,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261212033000 +0000" stop="20261212040000 +0000" channel="aljazeera.english">
-    <title lang="en">101 East</title>
-    <desc lang="en">101 East reports on the people and events shaping the Asia Pacific region.</desc>
+    <title lang="en">101 East : No Laughing Matter</title>
+    <desc lang="en">101 East explores India's thriving comedy scene where sometimes, humour is no laughing matter.</desc>
   </programme>
   <programme start="20261212040000 +0000" stop="20261212043000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -1118,7 +1122,7 @@
   </programme>
   <programme start="20261212120000 +0000" stop="20261212130000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : The 1980s in The Arab World P1</title>
-    <desc lang="en">A decade that reshaped the Arab world: war, political Islam and social change, as Gulf oil wealth combined with economic challenges, debt and unrest elsewhere.</desc>
+    <desc lang="en">A decade that changed the Arab world, as war in Lebanon and the Gulf, the First Intifada and the emergence of new Islamic movements reshaped regional politics.</desc>
   </programme>
   <programme start="20261212130000 +0000" stop="20261212140000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The World Now</title>
@@ -1129,8 +1133,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261212143000 +0000" stop="20261212150000 +0000" channel="aljazeera.english">
-    <title lang="en">101 East</title>
-    <desc lang="en">101 East reports on the people and events shaping the Asia Pacific region.</desc>
+    <title lang="en">101 East : No Laughing Matter</title>
+    <desc lang="en">101 East explores India's thriving comedy scene where sometimes, humour is no laughing matter.</desc>
   </programme>
   <programme start="20261212150000 +0000" stop="20261212160000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The Wider Story</title>
