@@ -128,25 +128,17 @@
     <title lang="en">Talk to Al Jazeera : Haitham Al Ghais</title>
     <desc lang="en">OPEC’s chief says the group can help stabilize oil markets after a volatile year.</desc>
   </programme>
-  <programme start="20261215200000 +0000" stop="20261215210000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera World : The 1980s in The Arab World P2</title>
-    <desc lang="en">A pivotal decade in the Arab world: war, new Islamic movements and social change, as Gulf oil wealth combined with economic crises and civil unrest elsewhere.</desc>
+  <programme start="20261215200000 +0000" stop="20261215203000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
-  <programme start="20261215210000 +0000" stop="20261215220000 +0000" channel="aljazeera.english">
+  <programme start="20261215203000 +0000" stop="20261215210000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20261215210000 +0000" stop="20261215233000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
     <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261215220000 +0000" stop="20261215223000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261215223000 +0000" stop="20261215230000 +0000" channel="aljazeera.english">
-    <title lang="en">Making Peace : The Possibilist</title>
-    <desc lang="en">Veteran mediator William Ury reflects on decades between enemies and the fragile art of diplomacy holding the world together.</desc>
-  </programme>
-  <programme start="20261215230000 +0000" stop="20261215233000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261215233000 +0000" stop="20261216000000 +0000" channel="aljazeera.english">
     <title lang="en">Inside Story</title>
@@ -425,8 +417,8 @@
     <desc lang="en">Iraqi Foreign Minister: Baghdad is balancing relationships with the U.S. and Iran, while safeguarding its own sovereignty.</desc>
   </programme>
   <programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="aljazeera.english">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigates : Myanmar - Bloodshed On The Border</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar’s civil war.</desc>
   </programme>
   <programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -525,8 +517,8 @@
     <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
   </programme>
   <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="aljazeera.english">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigates : Myanmar - Bloodshed On The Border</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar’s civil war.</desc>
   </programme>
   <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The World Now</title>
@@ -570,7 +562,7 @@
   </programme>
   <programme start="20261218193000 +0000" stop="20261218200000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Are economic sanctions losing their power?</desc>
   </programme>
   <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : The 1980s in The Arab World P2</title>
@@ -601,8 +593,8 @@
     <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="aljazeera.english">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigates : Myanmar - Bloodshed On The Border</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar’s civil war.</desc>
   </programme>
   <programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -650,7 +642,7 @@
   </programme>
   <programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Are economic sanctions losing their power?</desc>
   </programme>
   <programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -770,7 +762,7 @@
   </programme>
   <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Are economic sanctions losing their power?</desc>
   </programme>
   <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -865,12 +857,12 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Rory Stewart</title>
+    <desc lang="en">Rory Stewart talks middle powers, the Middle East, and AI.</desc>
   </programme>
   <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="aljazeera.english">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigates : Myanmar - Bloodshed On The Border</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar’s civil war.</desc>
   </programme>
   <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -945,8 +937,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Giuseppe Cavo Dragone</title>
+    <desc lang="en">NATO's Military chief says the alliance is investing in filling gaps as the U.S. scales down its commitments.</desc>
   </programme>
   <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -969,8 +961,8 @@
     <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
   </programme>
   <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="aljazeera.english">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigates : Myanmar - Bloodshed On The Border</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar’s civil war.</desc>
   </programme>
   <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The World Now</title>
@@ -982,7 +974,7 @@
   </programme>
   <programme start="20261221143000 +0000" stop="20261221150000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Are economic sanctions losing their power?</desc>
   </programme>
   <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The Wider Story</title>
@@ -1045,8 +1037,8 @@
     <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="aljazeera.english">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigates : Myanmar - Bloodshed On The Border</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar’s civil war.</desc>
   </programme>
   <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -1065,8 +1057,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261222043000 +0000" stop="20261222050000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk To Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <title lang="en">Talk to Al Jazeera : Rory Stewart</title>
+    <desc lang="en">Rory Stewart talks middle powers, the Middle East, and AI.</desc>
   </programme>
   <programme start="20261222050000 +0000" stop="20261222053000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -1161,8 +1153,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="aljazeera.english">
-    <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <title lang="en">Talk to Al Jazeera : Giuseppe Cavo Dragone</title>
+    <desc lang="en">NATO's Military chief says the alliance is investing in filling gaps as the U.S. scales down its commitments.</desc>
   </programme>
   <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : Rebel Writers - Algerian Voices</title>
