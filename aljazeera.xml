@@ -92,21 +92,17 @@
     <title lang="en">NEWS 30min</title>
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
-  <programme start="20261216143000 +0000" stop="20261216150000 +0000" channel="aljazeera.english">
+  <programme start="20261216143000 +0000" stop="20261216144500 +0000" channel="aljazeera.english">
     <title lang="en">Talk to Al Jazeera : Haitham Al Ghais</title>
     <desc lang="en">OPEC’s chief says the group can help stabilize oil markets after a volatile year.</desc>
   </programme>
-  <programme start="20261216150000 +0000" stop="20261216160000 +0000" channel="aljazeera.english">
+  <programme start="20261216144500 +0000" stop="20261216160000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The Wider Story</title>
     <desc lang="en">A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
   </programme>
-  <programme start="20261216160000 +0000" stop="20261216163000 +0000" channel="aljazeera.english">
+  <programme start="20261216160000 +0000" stop="20261216170000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
     <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261216163000 +0000" stop="20261216170000 +0000" channel="aljazeera.english">
-    <title lang="en">Dying Earth : Beyond The Oil Age</title>
-    <desc lang="en">The dark side of “green energy” - The real cost of cobalt mining in the DRC and how it impacts the nation’s environment.</desc>
   </programme>
   <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS: Lives in Focus</title>
@@ -570,7 +566,7 @@
   </programme>
   <programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="aljazeera.english">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Israel’s new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa’s “white genocide” narrative.</desc>
   </programme>
   <programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="aljazeera.english">
     <title lang="en">Witness : Her Name is Nanny Nellie</title>
@@ -586,7 +582,7 @@
   </programme>
   <programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Political scientist Vali Nasr argues that U.S. President Trump’s policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -650,7 +646,7 @@
   </programme>
   <programme start="20261220083000 +0000" stop="20261220090000 +0000" channel="aljazeera.english">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Israel’s new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa’s “white genocide” narrative.</desc>
   </programme>
   <programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -658,7 +654,7 @@
   </programme>
   <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Political scientist Vali Nasr argues that U.S. President Trump’s policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -762,7 +758,7 @@
   </programme>
   <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Political scientist Vali Nasr argues that U.S. President Trump’s policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -770,7 +766,7 @@
   </programme>
   <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="aljazeera.english">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Israel’s new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa’s “white genocide” narrative.</desc>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -865,8 +861,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261221193000 +0000" stop="20261221200000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera Explains : Ep 12</title>
-    <desc lang="en">Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <title lang="en">Al Jazeera Explains : When Strongmen Become Heroes</title>
+    <desc lang="en">Two leaders. Two promises: Sovereignty and security. Why do Ibrahim Traore and Nayib Bukele inspire such loyalty, and what is the price of power?</desc>
   </programme>
   <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : The 1980s in The Arab World P2</title>
@@ -945,8 +941,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera Explains : Ep 12</title>
-    <desc lang="en">Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <title lang="en">Al Jazeera Explains : When Strongmen Become Heroes</title>
+    <desc lang="en">Two leaders. Two promises: Sovereignty and security. Why do Ibrahim Traore and Nayib Bukele inspire such loyalty, and what is the price of power?</desc>
   </programme>
   <programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -982,7 +978,7 @@
   </programme>
   <programme start="20261222143000 +0000" stop="20261222150000 +0000" channel="aljazeera.english">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Israel’s new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa’s “white genocide” narrative.</desc>
   </programme>
   <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The Wider Story</title>
@@ -994,7 +990,7 @@
   </programme>
   <programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Political scientist Vali Nasr argues that U.S. President Trump’s policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS: Lives in Focus</title>
@@ -1065,8 +1061,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera Explains : Ep 12</title>
-    <desc lang="en">Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <title lang="en">Al Jazeera Explains : When Strongmen Become Heroes</title>
+    <desc lang="en">Two leaders. Two promises: Sovereignty and security. Why do Ibrahim Traore and Nayib Bukele inspire such loyalty, and what is the price of power?</desc>
   </programme>
   <programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -1082,7 +1078,7 @@
   </programme>
   <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Political scientist Vali Nasr argues that U.S. President Trump’s policy of downplaying the conflict with Iran is not working.</desc>
   </programme>
   <programme start="20261223070000 +0000" stop="20261223080000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -1094,7 +1090,7 @@
   </programme>
   <programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="aljazeera.english">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Israel’s new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa’s “white genocide” narrative.</desc>
   </programme>
   <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -1162,7 +1158,7 @@
   </programme>
   <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="aljazeera.english">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Israel’s new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa’s “white genocide” narrative.</desc>
   </programme>
   <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="aljazeera.english">
     <title lang="en">Witness : Balomania</title>
