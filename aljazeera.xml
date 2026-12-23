@@ -148,9 +148,13 @@
     <title lang="en">NEWS 30min</title>
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
-  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="aljazeera.english">
+  <programme start="20261222233000 +0000" stop="20261222233500 +0000" channel="aljazeera.english">
     <title lang="en">Inside Story</title>
     <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
+  </programme>
+  <programme start="20261222233500 +0000" stop="20261223000000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -570,7 +574,7 @@
   </programme>
   <programme start="20261225193000 +0000" stop="20261225200000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Can India become a global manufacturing and export powerhouse?</desc>
   </programme>
   <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : Rebel Writers - Algerian Voices</title>
@@ -650,7 +654,7 @@
   </programme>
   <programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Can India become a global manufacturing and export powerhouse?</desc>
   </programme>
   <programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -734,7 +738,7 @@
   </programme>
   <programme start="20261226223000 +0000" stop="20261226230000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Estonian Foreign Minister Margus Tsahkna argues that the West needs ‘to continue another year’ of support for Ukraine ‘and we’ll see the results.’</desc>
   </programme>
   <programme start="20261226230000 +0000" stop="20261226233000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -770,7 +774,7 @@
   </programme>
   <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Can India become a global manufacturing and export powerhouse?</desc>
   </programme>
   <programme start="20261227050000 +0000" stop="20261227053000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -806,7 +810,7 @@
   </programme>
   <programme start="20261227093000 +0000" stop="20261227100000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Estonian Foreign Minister Margus Tsahkna argues that the West needs ‘to continue another year’ of support for Ukraine ‘and we’ll see the results.’</desc>
   </programme>
   <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
@@ -910,7 +914,7 @@
   </programme>
   <programme start="20261228033000 +0000" stop="20261228040000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Estonian Foreign Minister Margus Tsahkna argues that the West needs ‘to continue another year’ of support for Ukraine ‘and we’ll see the results.’</desc>
   </programme>
   <programme start="20261228040000 +0000" stop="20261228043000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -945,7 +949,7 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261228083000 +0000" stop="20261228090000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk to Al Jazeera : Comfort Ero and Marina Egger</title>
+    <title lang="en">Talk to Al Jazeera : Comfort Ero and Mirjana Spoljaric</title>
     <desc lang="en">After a year of record-breaking humanitarian crises, NGO leaders talk peace, politics, and the laws of war.</desc>
   </programme>
   <programme start="20261228090000 +0000" stop="20261228093000 +0000" channel="aljazeera.english">
@@ -982,7 +986,7 @@
   </programme>
   <programme start="20261228143000 +0000" stop="20261228150000 +0000" channel="aljazeera.english">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Can India become a global manufacturing and export powerhouse?</desc>
   </programme>
   <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR: The Wider Story</title>
@@ -1013,8 +1017,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261228193000 +0000" stop="20261228200000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera Explains : Ep 13</title>
-    <desc lang="en">Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <title lang="en">Al Jazeera Explains : Decoding 2026. Unlocking 2027.</title>
+    <desc lang="en">As wars, rivalries and shifting alliances test the global order, Al Jazeera explains what 2026 revealed about power and what could redefine it in 2027.</desc>
   </programme>
   <programme start="20261228200000 +0000" stop="20261228210000 +0000" channel="aljazeera.english">
     <title lang="en">Al Jazeera World : Rebel Writers - Algerian Voices</title>
@@ -1093,8 +1097,8 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera Explains : Ep 13</title>
-    <desc lang="en">Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <title lang="en">Al Jazeera Explains : Decoding 2026. Unlocking 2027.</title>
+    <desc lang="en">As wars, rivalries and shifting alliances test the global order, Al Jazeera explains what 2026 revealed about power and what could redefine it in 2027.</desc>
   </programme>
   <programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS 30min</title>
@@ -1142,7 +1146,7 @@
   </programme>
   <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="aljazeera.english">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Estonian Foreign Minister Margus Tsahkna argues that the West needs ‘to continue another year’ of support for Ukraine ‘and we’ll see the results.’</desc>
   </programme>
   <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="aljazeera.english">
     <title lang="en">NEWS: Lives in Focus</title>
@@ -1161,7 +1165,7 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk to Al Jazeera : Comfort Ero and Marina Egger</title>
+    <title lang="en">Talk to Al Jazeera : Comfort Ero and Mirjana Spoljaric</title>
     <desc lang="en">After a year of record-breaking humanitarian crises, NGO leaders talk peace, politics, and the laws of war.</desc>
   </programme>
   <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="aljazeera.english">
