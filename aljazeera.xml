@@ -4,154 +4,6 @@
     <display-name>Al Jazeera English</display-name>
     <icon src="https://www.aljazeera.com/images/logo_aje.png" />
   </channel>
-  <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR</title>
-    <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229020000 +0000" channel="aljazeera.english">
-    <title lang="en">Nuked</title>
-    <desc lang="en">Bikini Atoll in the Marshall Islands has been destroyed by U.S. nuclear tests, condemning its residents to permanent exile and a fight for survival and justice.</desc>
-  </programme>
-  <programme start="20261229020000 +0000" stop="20261229030000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR</title>
-    <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="aljazeera.english">
-    <title lang="en">Dying Earth : The Last Shark</title>
-    <desc lang="en">A look at the environmental challenges for those fighting to save the vital eco-systems of Costa Rica’s oceans.</desc>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229043000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229043000 +0000" stop="20261229050000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk to Al Jazeera : Thanos Plevris</title>
-    <desc lang="en">Greece struggles to cope with migrant arrivals, and calls on EU to reform.</desc>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229053000 +0000" stop="20261229060000 +0000" channel="aljazeera.english">
-    <title lang="en">Inside Story</title>
-    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-  </programme>
-  <programme start="20261229060000 +0000" stop="20261229063000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="aljazeera.english">
-    <title lang="en">A Changing World? : Ro Khanna- America, Israel and the Limits of Power</title>
-    <desc lang="en">Ro Khanna joins Sreenivasan Jain on U.S. support for Israel, foreign policy failures, and Washington's global credibility.</desc>
-  </programme>
-  <programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR</title>
-    <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229080000 +0000" stop="20261229083000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera Explains : Decoding 2026. Unlocking 2027.</title>
-    <desc lang="en">As wars, rivalries and shifting alliances test the global order, Al Jazeera explains what 2026 revealed about power and what could redefine it in 2027.</desc>
-  </programme>
-  <programme start="20261229090000 +0000" stop="20261229093000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229093000 +0000" stop="20261229100000 +0000" channel="aljazeera.english">
-    <title lang="en">Witness : Expedition to Chernobyl</title>
-    <desc lang="en">40 years after the Chernobyl disaster, amid Russia’s war on Ukraine, a man returns to the Exclusion Zone in a race to preserve a disappearing culture.</desc>
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR</title>
-    <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229113000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229113000 +0000" stop="20261229120000 +0000" channel="aljazeera.english">
-    <title lang="en">Inside Story</title>
-    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-  </programme>
-  <programme start="20261229120000 +0000" stop="20261229130000 +0000" channel="aljazeera.english">
-    <title lang="en">Witness : Balomania</title>
-    <desc lang="en">A secret society of giant hot air balloon makers in Brazil risk everything to create and fly their masterpieces.</desc>
-  </programme>
-  <programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR: The World Now</title>
-    <desc lang="en">A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
-  </programme>
-  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="aljazeera.english">
-    <title lang="en">The Listening Post</title>
-    <desc lang="en">Three news outlets - The Continent, Equator and The Kyiv Independent - speak about challenging mainstream thinking and offering audiences new perspectives.</desc>
-  </programme>
-  <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR: The Wider Story</title>
-    <desc lang="en">A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
-  </programme>
-  <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="aljazeera.english">
-    <title lang="en">The Bottom Line</title>
-    <desc lang="en">Estonian Foreign Minister Margus Tsahkna argues that the West needs ‘to continue another year’ of support for Ukraine ‘and we’ll see the results.’</desc>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS: Lives in Focus</title>
-    <desc lang="en">A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
-  </programme>
-  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="aljazeera.english">
-    <title lang="en">Inside Story</title>
-    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229190000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR</title>
-    <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="aljazeera.english">
-    <title lang="en">Talk to Al Jazeera : Comfort Ero and Mirjana Spoljaric</title>
-    <desc lang="en">After a year of record-breaking humanitarian crises, NGO leaders talk peace, politics, and the laws of war.</desc>
-  </programme>
-  <programme start="20261229200000 +0000" stop="20261229210000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera World : Gaza Sound Man</title>
-    <desc lang="en">How does a war sound? A Palestinian sound engineer from Gaza examines the conflict and interprets the genocide through his own world of the sounds of the Strip.</desc>
-  </programme>
-  <programme start="20261229210000 +0000" stop="20261229220000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWSHOUR</title>
-    <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229220000 +0000" stop="20261229223000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229223000 +0000" stop="20261229230000 +0000" channel="aljazeera.english">
-    <title lang="en">Al Jazeera Untangles : Connected and Alone</title>
-    <desc lang="en">We’re constantly online, but more disconnected than ever.</desc>
-  </programme>
-  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="aljazeera.english">
-    <title lang="en">NEWS 30min</title>
-    <desc lang="en">Latest news and analysis from around the world.</desc>
-  </programme>
-  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="aljazeera.english">
-    <title lang="en">Inside Story</title>
-    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
-  </programme>
   <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="aljazeera.english">
     <title lang="en">NEWSHOUR</title>
     <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
@@ -1185,6 +1037,154 @@
     <desc lang="en">Latest news and analysis from around the world.</desc>
   </programme>
   <programme start="20270105233000 +0000" stop="20270106000000 +0000" channel="aljazeera.english">
+    <title lang="en">Inside Story</title>
+    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
+  </programme>
+  <programme start="20270106000000 +0000" stop="20270106010000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR</title>
+    <desc lang="en">Latest news and in-depth analysis of events from around the world, as they happen.</desc>
+  </programme>
+  <programme start="20270106010000 +0000" stop="20270106020000 +0000" channel="aljazeera.english">
+    <title lang="en">Srebrenica: Genocide On Trial</title>
+    <desc lang="en">Thirty years after the Dayton Agreement ended the Balkan wars, how the war crimes trials over the Srebrenica genocide created the International Criminal Court.</desc>
+  </programme>
+  <programme start="20270106020000 +0000" stop="20270106030000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR</title>
+    <desc lang="en">Latest news and in-depth analysis of events from around the world, as they happen.</desc>
+  </programme>
+  <programme start="20270106030000 +0000" stop="20270106033000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106033000 +0000" stop="20270106040000 +0000" channel="aljazeera.english">
+    <title lang="en">Witness : Japan - Girl Meets War</title>
+    <desc lang="en">Shurina, cast as a Kamikaze pilot in a school play, travels to WWII memorial sites across Japan to prepare for a performance in Okinawa.</desc>
+  </programme>
+  <programme start="20270106040000 +0000" stop="20270106043000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106043000 +0000" stop="20270106050000 +0000" channel="aljazeera.english">
+    <title lang="en">Al Jazeera Reels : The Life We Can Afford</title>
+    <desc lang="en">From rising debt and housing costs to hustle culture, how are economic pressures reshaping the way we spend, work, live and imagine our future?</desc>
+  </programme>
+  <programme start="20270106050000 +0000" stop="20270106053000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106053000 +0000" stop="20270106060000 +0000" channel="aljazeera.english">
+    <title lang="en">Inside Story</title>
+    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
+  </programme>
+  <programme start="20270106060000 +0000" stop="20270106063000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106063000 +0000" stop="20270106070000 +0000" channel="aljazeera.english">
+    <title lang="en">The Bottom Line</title>
+    <desc lang="en">Former U.S. diplomat Hady Amr says Washington should recognize Palestinian statehood and shift its policy on Palestine/Israel.</desc>
+  </programme>
+  <programme start="20270106070000 +0000" stop="20270106080000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR</title>
+    <desc lang="en">Latest news and in-depth analysis of events from around the world, as they happen.</desc>
+  </programme>
+  <programme start="20270106080000 +0000" stop="20270106083000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106083000 +0000" stop="20270106090000 +0000" channel="aljazeera.english">
+    <title lang="en">Counting the Cost</title>
+    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+  </programme>
+  <programme start="20270106090000 +0000" stop="20270106093000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106093000 +0000" stop="20270106100000 +0000" channel="aljazeera.english">
+    <title lang="en">Al Jazeera Untangles : The Privacy Paradox</title>
+    <desc lang="en">We claim to value privacy, but surrender it daily, often without knowing.</desc>
+  </programme>
+  <programme start="20270106100000 +0000" stop="20270106110000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR</title>
+    <desc lang="en">Latest news and in-depth analysis of events from around the world, as they happen.</desc>
+  </programme>
+  <programme start="20270106110000 +0000" stop="20270106113000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106113000 +0000" stop="20270106120000 +0000" channel="aljazeera.english">
+    <title lang="en">Inside Story</title>
+    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
+  </programme>
+  <programme start="20270106120000 +0000" stop="20270106130000 +0000" channel="aljazeera.english">
+    <title lang="en">Al Jazeera World : Cuba - Technological Disobedience</title>
+    <desc lang="en">In Cuba under a continuing U.S. economic blockade, mechanics and inventors breathe new life into old machines in order to survive at a time of scarcity.</desc>
+  </programme>
+  <programme start="20270106130000 +0000" stop="20270106140000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR: The World Now</title>
+    <desc lang="en">A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
+  </programme>
+  <programme start="20270106140000 +0000" stop="20270106143000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106143000 +0000" stop="20270106150000 +0000" channel="aljazeera.english">
+    <title lang="en">Talk to Al Jazeera : Geoffrey Hinton</title>
+    <desc lang="en">Godfather of AI: We're going to create beings smarter than we are.</desc>
+  </programme>
+  <programme start="20270106150000 +0000" stop="20270106160000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR: The Wider Story</title>
+    <desc lang="en">A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
+  </programme>
+  <programme start="20270106160000 +0000" stop="20270106163000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106163000 +0000" stop="20270106170000 +0000" channel="aljazeera.english">
+    <title lang="en">Dying Earth : Nothing Grows Forever</title>
+    <desc lang="en">Exploring the impact of Costa Rica’s pioneering efforts to prioritise environment over economic growth for its people.</desc>
+  </programme>
+  <programme start="20270106170000 +0000" stop="20270106173000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS: Lives in Focus</title>
+    <desc lang="en">A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+  </programme>
+  <programme start="20270106173000 +0000" stop="20270106180000 +0000" channel="aljazeera.english">
+    <title lang="en">Inside Story</title>
+    <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
+  </programme>
+  <programme start="20270106180000 +0000" stop="20270106190000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR</title>
+    <desc lang="en">Latest news and in-depth analysis of events from around the world, as they happen.</desc>
+  </programme>
+  <programme start="20270106190000 +0000" stop="20270106193000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106193000 +0000" stop="20270106200000 +0000" channel="aljazeera.english">
+    <title lang="en">The Listening Post</title>
+    <desc lang="en">The Cockroach Janta Party is challenging India’s political and media establishment. What’s fuelling its rise and what does it reveal about journalism’s future?</desc>
+  </programme>
+  <programme start="20270106200000 +0000" stop="20270106210000 +0000" channel="aljazeera.english">
+    <title lang="en">Witness : Cine-Guerillas</title>
+    <desc lang="en">How media was used as a political weapon in the anti-colonial struggle during the Algerian war of independence.</desc>
+  </programme>
+  <programme start="20270106210000 +0000" stop="20270106220000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWSHOUR</title>
+    <desc lang="en">Latest news and in-depth analysis of events from around the world, as they happen.</desc>
+  </programme>
+  <programme start="20270106220000 +0000" stop="20270106223000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106223000 +0000" stop="20270106230000 +0000" channel="aljazeera.english">
+    <title lang="en">People &amp; Power : In Their Own Hands - Ghana’s Drug Vigilantes</title>
+    <desc lang="en">In Ghana, vigilantes patrol the streets, fighting an opioid crisis. We meet the men taking the law into their own hands.</desc>
+  </programme>
+  <programme start="20270106230000 +0000" stop="20270106233000 +0000" channel="aljazeera.english">
+    <title lang="en">NEWS 30min</title>
+    <desc lang="en">Latest news and analysis from around the world.</desc>
+  </programme>
+  <programme start="20270106233000 +0000" stop="20270107000000 +0000" channel="aljazeera.english">
     <title lang="en">Inside Story</title>
     <desc lang="en">Beyond the headlines to the heart of the daily news. Al Jazeera gets the Inside Story from the best global minds.</desc>
   </programme>
